@@ -30,3 +30,15 @@ AGUA DEL OJO: 0/5
 SINCRONIZACIÓN: 100% ▶ INICIANDO NAVE…
 ```
 
+## Valores en los momentos clave
+
+Para que los números que se vean o se digan sean coherentes (por ejemplo, Nahu dice *"Dieciocho. Yo tengo cuatro"* en el Ep. 14):
+
+| Momento | Nivel | FUE | AGI | RES | PER | AST |
+|---|---|---|---|---|---|---|
+| Ep. 2 (primera ventana) | 1 | 3 | 6 | 4 | 5 | 7 |
+| Ep. 14 (frente a Borak) | 7 | **4** | 9 | 6 | 8 | 10 |
+| Ep. 22 (final de la Parte 1) | 12 | 8 | 13 | 10 | 12 | 15 |
+
+- **La fuerza es lo que menos sube** (de 3 a 8 en toda la Parte 1). En el Ep. 14 solo ha subido un punto. Es la identidad de Nahu: gana con AGI y AST.
+- Las estadísticas completas **solo se muestran en pantalla en los Ep. 2 y 22**. En medio solo se mencionan si la historia lo pide (como FUE en el Ep. 14), para no gastar ventanas.

@@ -14,6 +14,7 @@
 - Caminan hacia el oeste, a los **valles verdes**. Así lo recuerdan los nómadas de Seret: *"caminaron hacia los valles verdes… y nunca volvieron"*.
 - Por el camino dejan **trampas y mecanismos** en las Cuevas de los Ancestros para proteger rutas y depósitos.
 - Algunos se quedan en el camino y se mezclan con otros pueblos. Eso explica las pinturas que estudian los lectores de marcas de Maraqa.
+- **Las marcas son la escritura de la tripulación**, simplificada para poder pintarla en la roca: rayas, curvas y puntos que forman palabras ("cielo", "caer", "los que vinieron de arriba"). Los lectores de Maraqa conservan una parte del significado; nadie sabe ya de dónde salió. Es la misma escritura que forma, sin fallos, las ventanas del sistema: por eso Nahu aprende a leerla tan rápido (Ep. 13) y por eso, al aprenderla, las ventanas se limpian.
 
 ## Era 2 — La fundación de Kaywa
 

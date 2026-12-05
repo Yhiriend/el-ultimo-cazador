@@ -36,3 +36,26 @@ Es el "contador" que genera intriga en toda la temporada.
 | 2 → 1 | Ep. 19 | Flecha de un arquero colono |
 | 1 → 0 | Ep. 21 | Trampas del templo: **la última gota** |
 
+## La sincronización episodio a episodio
+
+No todas las subidas se ven. Algunas pasan **sin ventana**, para no gastar el máximo de 2 por episodio, y por eso el salto del Ep. 13 parece tan grande:
+
+| Ep. | Sincronización | ¿Se ve? | Por qué sube |
+|---|---|---|---|
+| 2 | 3% | Sí | Primera ventana |
+| 3 | 5% | Sí | Toca el Agua del Ojo |
+| 6 | 8% | Sí | Bebe el primer sorbo |
+| 8 | ~12% | No | Toca el fragmento de casco (la marca brilla más que nunca) |
+| 12 | ~15% | No | Toca la piedra de luz y bebe el segundo sorbo |
+| 13 | 40% | Sí | Piedra de luz + descifrar marcas + la espiral de la pintura, todo a la vez |
+| 16 | 65% | Sí | La Hoja de Piedra-Cielo |
+| 20 | 85% | Sí | Entiende que los valles verdes son Kaywa |
+| 22 | 100% | Sí | La nave |
+
+## Los animales y la tecnología de la Espiral
+
+Los animales **rehúyen** la tecnología de la nave: la luz de la marca, la piedra de luz y el metal. Lo perciben como algo antinatural (en realidad, captan un zumbido y una luz que los humanos no notan).
+
+- **Ep. 08:** los ojos del Bosque Oscuro huyen cuando la marca brilla al tocar el fragmento.
+- **Ep. 13:** el oso de las cavernas aparta la cara de la piedra de luz y deja pasar a Nahu. Nahu une los dos momentos en voz alta.
+- **Regla de uso:** no puede convertirse en una solución fácil. Funciona con animales que no están atacando (que miran, que duermen); con un animal ya lanzado al ataque, como el lobo del Ep. 06, no sirve. 📝 En la Parte 2 puede explicar por qué la zona de la nave está vacía de animales.

@@ -70,7 +70,7 @@ VO (Nahu): Entonces queda uno.
 Corte a negro. Texto: **Ep. 7/22**.
 
 ## Notas de producción
-- **El "trueno sin nubes" es un disparo de los colonos** (cañón o arcabuz, muy lejos). No se explica aquí: se entiende en el Ep. 10, cuando aparecen los hombres de metal. El sonido debe ser un estampido seco y único, distinto de un trueno normal.
+- **El "trueno sin nubes" es un disparo de los colonos** (un mosquete de la avanzada que caza bisontes al otro lado de la muralla, en el Bosque de Espinas; ver [mapa.md](../../../mundo/mapa.md)). No se explica aquí: se entiende en el Ep. 10, cuando aparecen los hombres de metal. El sonido debe ser un estampido seco y único, distinto de un trueno normal.
 - **Ojo de Cazador** se activa una vez más (plano 3) con el mismo efecto visual. Ya es reconocible para el espectador.
 - **El cuchillo se mella** en el plano 11. Es una marca de continuidad: la hoja queda con una pequeña muesca desde aquí. Refuerza el límite del arma ("no puede cortar la muralla de espinas") sin decirlo con palabras.
 - **La muralla de zarzas** y la ventana `CAMINO BLOQUEADO` se resuelven en el Ep. 18 (`CAMINO DESBLOQUEADO`). Conviene guardar el mismo encuadre del plano 12 para repetirlo allí.

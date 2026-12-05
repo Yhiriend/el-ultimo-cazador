@@ -8,6 +8,8 @@
 - **Creencias:** la ley de la colina; el Ojo de Agua es sagrado; los cuentos de "los Primeros que cayeron de la estrella".
 - **Rito de paso:** a los **16 inviernos**, el Maestro de Pruebas pone una prueba de caza. Quien la pasa se vuelve hombre o mujer de Kaywa.
 - **Actitud hacia el exterior:** miedo y rechazo. Querer salir es tabú.
+- **Cómo los ven los demás:** para Maraqa y Hakaru, Kaywa es casi una leyenda: "la gente del valle que nunca sale". Nadie de fuera entra al valle, porque para llegar hay que cruzar el Bosque Oscuro ("el bosque donde nadie entra", dice la jefa en el Ep. 11) o la muralla de zarzas. Por eso a Nahu nadie lo reconoce como de Kaywa, y él tampoco lo dice.
+- **Idioma:** Kaywa, Maraqa y Hakaru hablan lenguas del mismo tronco y se entienden con acentos distintos. Los nómadas de Seret también, con más esfuerzo. Solo los colonos hablan un idioma totalmente ajeno (ver [colonos.md](../personajes/colonos.md)).
 
 ## Maraqa (pescadores de la costa)
 - **Cómo viven:** de la pesca, en canoas y con redes trenzadas de palma.

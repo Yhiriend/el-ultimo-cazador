@@ -14,10 +14,12 @@
 ## Los tres bandidos
 - **Ep. 13.** Saqueadores que buscan "el tesoro de los dioses". Tienen a Ilka atada.
 - Nombres: **Gor** (el grande), **Sik** (el nervioso) y **Murr** (el líder, con una cicatriz).
-- Nahu los vence separándolos en la oscuridad y usando la cuerda.
+- Nahu los vence separándolos en la oscuridad y usando la cuerda: Sik cae en un lazo, Gor tropieza y Murr huye de la sombra de Nahu en la luz azul ("los dioses").
+- 📝 **Murr** huye y no vuelve en la Parte 1. Puede reaparecer en la Parte 2 contándoles a los colonos lo del "chico de la luz azul".
 
 ## Luchadores y aldeanos de Hakaru
-- **Ep. 14.** Le cuentan a Nahu las reglas del Círculo de Piedras y que Borak lleva años invicto.
+- **Ep. 14.** Le cuentan a Nahu las reglas del Círculo de Piedras y que Borak lleva seis inviernos invicto.
+- **El luchador vencido (Ep. 14):** el último que perdió contra Borak. Bromista y amable, le presta a Nahu una piel de cabra y le explica las reglas, que solo Borak conoce el camino para bajar y que quien lo vence recibe su regalo. Sin nombre en la Parte 1.
 
 ## Viejo nómada de Seret
 - **Ep. 20.** Cuenta la historia de su abuelo:

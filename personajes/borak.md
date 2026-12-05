@@ -3,7 +3,7 @@
 **Rol:** campeón de Hakaru · **Edad:** unos 30
 
 ## En pocas palabras
-Una montaña de músculo. Lleva años sin perder en el Círculo de Piedras. Es orgulloso pero **noble**: cuando pierde, se ríe, abraza a quien lo venció y le entrega su equipo.
+Una montaña de músculo. Lleva **seis inviernos** sin perder en el Círculo de Piedras. Es orgulloso pero **noble**: cuando pierde, se ríe, abraza a quien lo venció y le entrega su equipo.
 
 ## Personalidad
 - Ruidoso y bromista, con risa de trueno.
@@ -27,7 +27,7 @@ Con la habilidad **Lectura de Combate** (Ep. 15), la debilidad se revela: *"Gira
    > *"Eres pequeño, pero piensas como un lobo viejo."*
 
 ## Rol después
-Le indica a Nahu el único camino para bajar: el Bosque de los Susurros. 📝 Puede volver en la Parte 2 como aliado de fuerza bruta.
+Es el único que conoce el camino para bajar de la cima (por eso Nahu necesita vencerlo, Ep. 14). Se lo indica: el Bosque de los Susurros. 📝 Puede volver en la Parte 2 como aliado de fuerza bruta.
 
 ## Ficha visual (para la IA)
 - Hombre enorme, de casi dos metros, con hombros anchísimos y cabeza rapada.

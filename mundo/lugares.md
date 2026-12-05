@@ -1,5 +1,7 @@
 # Lugares
 
+> Direcciones, ruta y calendario del viaje: ver [mapa.md](mapa.md).
+
 Están en el orden en que Nahu los visita en la Parte 1. La **paleta** es el color dominante de cada zona, que ayuda a reconocer el episodio de un vistazo.
 
 | Lugar | Episodios | Paleta |

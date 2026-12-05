@@ -1,0 +1,24 @@
+# Registro de decisiones
+
+
+| Tema | Decisión |
+|---|---|
+| Nombres | ✅ Se mantienen |
+| Giro: el pueblo de Nahu desciende de la tripulación de la nave | ✅ Aprobado |
+| Narración | ✅ Mezcla: voz en off interior de Nahu, diálogos en escena y ventanas del sistema en texto |
+| Cantidad de episodios | ✅ 22 episodios de 60–90 s |
+| Sistema de videojuego | ✅ Aprobado (ver `sistema/`) |
+| Edad de Nahu | ✅ **16 años** (Ilka 17) |
+| Organización | ✅ Repositorio con carpetas por tema, parte y capítulo |
+
+## Edad de Nahu: por qué 16
+
+**Recomendación: 16 años**, con Ilka de 17. Las razones:
+
+1. **Credibilidad física.** Vence a un lobo, a tres bandidos y al campeón de una tribu de luchadores. A los 14 años se ve forzado. A los 16 todavía es el más pequeño y el que menos fuerza tiene (justo lo que necesita la historia), pero es creíble que gane con astucia.
+2. **Sigue siendo un rito de paso.** A los 16 todavía es "el niño que se vuelve hombre", así que la prueba de los conejos mantiene todo su peso emocional.
+3. **Monetización.** Si el protagonista se ve como un niño, YouTube y TikTok pueden clasificar la serie como **contenido para niños**. Eso desactiva los comentarios y los anuncios personalizados, y baja mucho el RPM. Un protagonista adolescente mayor atrae a la audiencia que más consume este género (16–30 años) y evita ese riesgo.
+4. **Producción con IA.** Los generadores de video suelen restringir escenas de violencia o peligro cuando el personaje parece un niño pequeño. Con 16 años y un diseño más juvenil-adulto hay menos bloqueos.
+5. **Margen para crecer.** Si hay Parte 2 y Parte 3, puede llegar a los 17–18 con un cambio visual natural (más alto, cicatrices, equipo nuevo).
+
+Más joven (12–14) le quitaría credibilidad y monetización. Mayor (18 o más) le quitaría el sentido de "primera aventura" y de rito de paso. **16 es el punto justo.**

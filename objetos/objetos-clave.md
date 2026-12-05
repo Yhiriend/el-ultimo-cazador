@@ -31,6 +31,7 @@ Cura heridas graves.
 ## Metal desconocido (???)
 - **Descripción:** un fragmento liso, frío y gris, del tamaño de una mano. No tiene ni una raya de óxido.
 - **Función:** objeto misterioso que ocupa un espacio del inventario sin uso aparente. El espectador se pregunta por qué lo guarda.
+- **Pista oculta (Ep. 8):** al obtenerlo, la ventana parpadea y durante un solo fotograma dice `FRAGMENTO DE CASCO`.
 - **Revelación (Ep. 22):** encaja con el casco de la nave.
 
 ## Cuerda trenzada

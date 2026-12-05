@@ -17,7 +17,7 @@ Un chico de una tribu primitiva rompe el tabú de su aldea para explorar el mund
 | Sistema de videojuego | ✅ Aprobado |
 | Desglose en 22 episodios | ✅ Aprobado |
 | Lore ampliado (línea de tiempo, facciones, fichas) | ✅ Aprobado |
-| Diálogos | ✍️ En curso (Ep. 01–07 en borrador) |
+| Diálogos | ✍️ En curso (Ep. 01–08 en borrador) |
 | Producción (prompts y video) | ⏳ Pendiente |
 
 ---

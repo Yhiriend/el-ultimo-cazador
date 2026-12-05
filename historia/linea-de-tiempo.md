@@ -1,6 +1,6 @@
 # Línea de tiempo del mundo
 
-> 📝 **Propuesta de lore, pendiente de revisión.** Esta es la historia "real" que el espectador no conoce. Sirve para que todo sea coherente. Se revela poco a poco y nunca de golpe.
+> ✅ **Lore aprobado.** Esta es la historia "real" que el espectador no conoce. Sirve para que todo sea coherente. Se revela poco a poco y nunca de golpe.
 
 ## Era 0 — Los Primeros (hace unos 300 años)
 

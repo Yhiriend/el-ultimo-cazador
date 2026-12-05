@@ -9,6 +9,7 @@
   - **Máximo 3 líneas** y **2 a 3 segundos** en pantalla.
   - **En el tercio superior del video**, lejos de los botones de la derecha y del texto inferior de TikTok, Reels y Shorts.
   - **Máximo 1 o 2 ventanas por episodio** para que no tapen la historia.
+  - **Indicadores aparte:** la barra de vida y el contador `AGUA DEL OJO x/5` no son ventanas. Son una sola línea, sin marco, en una esquina del tercio superior, y aparecen solo cuando cambian. No cuentan para el máximo de 2 ventanas.
   - **Un sonido propio** (un "ding" suave, y uno distinto para los títulos o logros). Se vuelve la marca sonora de la serie.
 - **Cómo se mezclan las voces** (lo que elegiste):
   - **Voz en off de Nahu** (monólogo interior, en presente): sirve para avanzar rápido y para los ganchos.

@@ -10,6 +10,7 @@
 | Sistema de videojuego | ✅ Aprobado (ver `sistema/`) |
 | Edad de Nahu | ✅ **16 años** (Ilka 17) |
 | Organización | ✅ Repositorio con carpetas por tema, parte y capítulo |
+| Lore ampliado (línea de tiempo, facciones, fichas y secretos) | ✅ Aprobado el 05/12/2026. 📝 queda solo para lo que sigue por decidir |
 
 ## Edad de Nahu: por qué 16
 

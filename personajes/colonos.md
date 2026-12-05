@@ -20,7 +20,7 @@ Hombres de otra tierra que llegaron por el mar en barcos enormes. Tienen armadur
 
 **En la Parte 1 Nahu nunca pelea con ellos: siempre los esquiva.** Son demasiado poderosos, y eso deja el enfrentamiento para la Parte 2.
 
-## Líder 📝 (propuesta)
+## Líder
 **El Capitán Varek**: un explorador ambicioso, culto y frío. No es un bruto, sino alguien que **quiere entender** la tecnología para dársela a su rey. Puede aparecer de espaldas en el Ep. 19, mirando el mapa con la espiral, sin mostrar la cara hasta la Parte 2.
 
 ## Ficha visual (para la IA)

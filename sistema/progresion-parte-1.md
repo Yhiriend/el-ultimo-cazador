@@ -7,7 +7,7 @@
 | 3 | 2 | Al tocar el Agua del Ojo, la sincronización sube del 3% al 5% |
 | 4 | 2 | Aparece la misión oculta "Vuelve a casa" |
 | 5 | 2 | Título: Rompe-Tabú |
-| 6 | 2 → 3 | Barra de vida en rojo; Agua 4/5; Instinto de Supervivencia |
+| 6 | 2 → 3 | Barra de vida en rojo; Agua 4/5; Instinto de Supervivencia; título Cazador de Lobos; sincronización 5% → 8% |
 | 7 | 3 | Ventana: `CAMINO BLOQUEADO — Requiere: ???` frente al muro de espinas |
 | 8 | 3 → 4 | `OBJETO DESCONOCIDO OBTENIDO`; la ventana parpadea |
 | 9 | 4 | Constructor |

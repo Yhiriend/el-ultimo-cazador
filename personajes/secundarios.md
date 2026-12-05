@@ -13,7 +13,7 @@
 
 ## Los tres bandidos
 - **Ep. 13.** Saqueadores que buscan "el tesoro de los dioses". Tienen a Ilka atada.
-- 📝 Nombres propuestos: **Gor** (el grande), **Sik** (el nervioso) y **Murr** (el líder, con una cicatriz).
+- Nombres: **Gor** (el grande), **Sik** (el nervioso) y **Murr** (el líder, con una cicatriz).
 - Nahu los vence separándolos en la oscuridad y usando la cuerda.
 
 ## Luchadores y aldeanos de Hakaru

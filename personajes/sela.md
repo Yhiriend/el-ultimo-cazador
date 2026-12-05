@@ -10,7 +10,7 @@ Dulce, sabia y más fuerte de lo que parece. Guarda el **Ojo de Agua**, el manan
 - **Prudente:** cree en el tabú, pero no por miedo, sino porque intuye que afuera hay algo peligroso.
 - **Valiente en silencio:** aunque le duele, le da a su hijo lo más valioso que tiene.
 
-## Secreto 📝 (propuesta)
+## Secreto
 Viene de un **linaje de curanderas** que custodia el Ojo de Agua desde la fundación de Kaywa. Su madre le contó que el agua "viene de donde vinieron los Primeros". Cuando nació Nahu y vio lo nítida que era su marca, **supo que algún día se iría**. *(Se puede revelar en la Parte 2.)*
 
 ## Momentos clave en la Parte 1

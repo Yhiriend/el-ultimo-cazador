@@ -19,7 +19,7 @@ Cada frase es una pista:
 - **"montaña de metal"** → la nave estrellada.
 - **"lo que los persigue aún los busca"** → la amenaza de la Parte 2.
 
-## Momento extra 📝 (propuesta)
+## Momento extra
 Al final de la fogata, el Viejo Ib mira la muñeca de Nahu y le susurra algo que nadie más oye: *"La estrella también te está mirando, muchacho."* Justo después aparece la misión oculta **"Vuelve a casa"**.
 
 ## Ficha visual (para la IA)

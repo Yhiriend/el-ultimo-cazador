@@ -2,13 +2,13 @@
 
 | Ep. | Título | Acto | Diálogos |
 |---|---|---|---|
-| 01 | [La estrella que se movía](ep01-la-estrella-que-se-movia.md) | I | ⏳ |
-| 02 | [Tres conejos](ep02-tres-conejos.md) | I | ⏳ |
-| 03 | [El agua que brilla](ep03-el-agua-que-brilla.md) | I | ⏳ |
-| 04 | [Los que cayeron de la estrella](ep04-los-que-cayeron-de-la-estrella.md) | II | ⏳ |
-| 05 | [Romper el tabú](ep05-romper-el-tabu.md) | II | ⏳ |
-| 06 | [El lobo](ep06-el-lobo.md) | III | ⏳ |
-| 07 | [La pradera y el muro de espinas](ep07-la-pradera-y-el-muro-de-espinas.md) | III | ⏳ |
+| 01 | [La estrella que se movía](ep01-la-estrella-que-se-movia.md) | I | ✍️ Borrador |
+| 02 | [Tres conejos](ep02-tres-conejos.md) | I | ✍️ Borrador |
+| 03 | [El agua que brilla](ep03-el-agua-que-brilla.md) | I | ✍️ Borrador |
+| 04 | [Los que cayeron de la estrella](ep04-los-que-cayeron-de-la-estrella.md) | II | ✍️ Borrador |
+| 05 | [Romper el tabú](ep05-romper-el-tabu.md) | II | ✍️ Borrador |
+| 06 | [El lobo](ep06-el-lobo.md) | III | ✍️ Borrador |
+| 07 | [La pradera y el muro de espinas](ep07-la-pradera-y-el-muro-de-espinas.md) | III | ✍️ Borrador |
 | 08 | [El Bosque Oscuro](ep08-el-bosque-oscuro.md) | IV | ⏳ |
 | 09 | [El puente](ep09-el-puente.md) | IV | ⏳ |
 | 10 | [Hombres de metal](ep10-hombres-de-metal.md) | IV | ⏳ |

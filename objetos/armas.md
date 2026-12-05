@@ -12,9 +12,9 @@ Las armas que Nahu usa o encuentra en la Parte 1. Las estadísticas de bonificac
 
 ## 1. Cuchillo de obsidiana
 - **Descripción:** hoja de obsidiana negra y brillante, con mango de hueso envuelto en cuero. En la base de la hoja hay **una espiral grabada**.
-- **Historia:** ha pasado de padre a hijo en la familia de Toran desde la fundación de Kaywa. 📝 Nadie recuerda quién grabó la espiral.
+- **Historia:** ha pasado de padre a hijo en la familia de Toran desde la fundación de Kaywa. Nadie recuerda quién grabó la espiral.
 - **Usos:** caza (Ep. 2), pelea con el lobo (Ep. 6), marcar árboles en el laberinto (Ep. 16).
-- **Límite:** no puede cortar la muralla de espinas (Ep. 7).
+- **Límite:** no puede cortar la muralla de espinas (Ep. 7). Al intentarlo se le salta una esquirla y **la hoja queda mellada** desde ese episodio.
 - **Pista:** la espiral coincide con la de la puerta del templo.
 
 ```

@@ -39,7 +39,7 @@ Cura heridas graves.
 
 ## Piedra de luz
 - **Descripción:** una roca translúcida que brilla sola con luz azulada.
-- **Dilema de inventario (Ep. 12):** con la bolsa llena, Nahu tiene que dejar algo para llevarla. 📝 Propuesta: deja parte de la carne seca de su provisión.
+- **Dilema de inventario (Ep. 12):** con la bolsa llena, Nahu tiene que dejar algo para llevarla. Deja parte de la carne seca de su provisión (se la dio Sela al despedirse, en el Ep. 05).
 - **Revelación:** es una celda de energía de la nave.
 
 ## Chaqueta de cuero endurecido

@@ -1,6 +1,6 @@
 # Facciones y pueblos
 
-> Lo marcado con 📝 es una propuesta de lore pendiente de revisión.
+> ✅ Lore aprobado.
 
 ## Pueblo de Kaywa
 - **Quiénes son:** descendientes de la tripulación de la nave, aunque ellos no lo saben.
@@ -14,7 +14,7 @@
 - **Carácter:** alegres, supersticiosos y desconfiados con los extraños al principio.
 - **Los lectores de marcas:** un grupo de estudiosos que interpreta los símbolos de las cuevas. Ilka es aprendiz.
 - **Gobierno:** una **jefa**, que es la madre de Ilka.
-- 📝 Comercian a veces con Hakaru: pescado seco a cambio de pieles.
+- Comercian a veces con Hakaru: pescado seco a cambio de pieles.
 
 ## Hakaru (luchadores de la montaña)
 - **Cómo viven:** pastores de cabras y cazadores de montaña.
@@ -32,7 +32,7 @@
 - **Equipo:** armaduras de metal, mosquetes (los "palos que escupen fuego"), arqueros y barcos grandes.
 - **Objetivo:** buscan "el fuego que cae del cielo". Vieron luces y tienen mapas con dibujos del cielo y **la espiral**.
 - **Rol:** la **amenaza de fondo** de toda la serie. En la Parte 1 nunca se enfrentan directamente con Nahu, que solo los esquiva.
-- 📝 Ver [personajes/colonos.md](../personajes/colonos.md) para un posible líder.
+- Ver [personajes/colonos.md](../personajes/colonos.md) para su líder.
 
 ## Los Bandidos de las Cuevas
 - **Quiénes son:** tres saqueadores que buscan "el tesoro de los dioses" en las cuevas.

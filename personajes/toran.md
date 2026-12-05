@@ -10,11 +10,11 @@ Serio, de pocas palabras y respetado por todos. Pone las pruebas de paso a la ad
 - **Callado:** cada frase suya pesa.
 - **Protector en secreto:** sabe desde hace años que su hijo se irá y lo ha entrenado para eso sin decírselo.
 
-## Secreto 📝 (propuesta)
+## Secreto
 De joven, Toran **también quiso cruzar la colina**. Llegó hasta la Pradera de los Vientos, vio algo (¿los primeros barcos colonos?) y volvió. Nunca se lo contó a nadie. Por eso no prohíbe a Nahu irse: siente que su hijo va a hacer lo que él no se atrevió. *(Se puede revelar en la Parte 2.)*
 
 ## Momentos clave en la Parte 1
-- Ep. 1: llama a Nahu con el cuerno y le entrega el **cuchillo de obsidiana** familiar.
+- Ep. 1: llama a Nahu con el cuerno y le entrega el **cuchillo de obsidiana** familiar. Ve brillar la marca de su hijo y finge no haberlo visto.
 - Ep. 2: pone la condición: *"Tres conejos antes de que el sol toque la montaña."*
 - Ep. 2: lo felicita con una mano en el hombro. Es la primera vez.
 - Ep. 5: no lo prohíbe; solo dice *"Si cruzas, no te protegerá el nombre de Kaywa."*

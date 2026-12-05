@@ -10,7 +10,7 @@
 - Ep. 22: **Heredero de la Estrella**
 
 **Misiones** (ventanas que marcan objetivos):
-- Ep. 1: `MISIÓN: Caza 3 conejos antes del ocaso [0/3]`
+- Ep. 1–2: *Caza 3 conejos antes del ocaso*. La pone Toran de palabra; **no sale en ventana**, para no adelantar la primera aparición del sistema al final del Ep. 02.
 - Ep. 11: `MISIÓN SECUNDARIA: Rescata a Ilka en las Cuevas de los Ancestros`
 - Ep. 14: `DESAFÍO: Vence al campeón de Hakaru`
 - Ep. 20: `MISIÓN PRINCIPAL: Encuentra el Templo de los que Cayeron`

@@ -44,5 +44,7 @@ Una **espiral** en la cara interna de la muñeca izquierda. Para la aldea es una
 - **Ropa inicial:** taparrabos y faja de piel de conejo, sandalias de cuero y una bolsa de piel cruzada al pecho.
 - **Evolución visual** (se acumula):
   - Ep. 6: collar de diente de lobo y cicatriz leve en el antebrazo derecho.
+  - Ep. 9: pierde las sandalias de cuero en el río; va **descalzo** en el Ep. 10.
+  - Ep. 11: **sandalias de fibra de palma** de Maraqa.
   - Ep. 15: chaqueta de cuero endurecido de Borak y lanza a la espalda.
   - Ep. 16: la Hoja de Piedra-Cielo en la cintura.

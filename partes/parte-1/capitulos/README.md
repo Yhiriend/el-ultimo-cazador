@@ -10,12 +10,12 @@
 | 06 | [El lobo](ep06-el-lobo.md) | III | ✍️ Borrador |
 | 07 | [La pradera y el muro de espinas](ep07-la-pradera-y-el-muro-de-espinas.md) | III | ✍️ Borrador |
 | 08 | [El Bosque Oscuro](ep08-el-bosque-oscuro.md) | IV | ✍️ Borrador |
-| 09 | [El puente](ep09-el-puente.md) | IV | ⏳ |
-| 10 | [Hombres de metal](ep10-hombres-de-metal.md) | IV | ⏳ |
-| 11 | [Maraqa](ep11-maraqa.md) | V | ⏳ |
-| 12 | [Las Cuevas](ep12-las-cuevas.md) | VI | ⏳ |
-| 13 | [Los bandidos](ep13-los-bandidos.md) | VI | ⏳ |
-| 14 | [Hakaru](ep14-hakaru.md) | VII | ⏳ |
+| 09 | [El puente](ep09-el-puente.md) | IV | ✍️ Borrador |
+| 10 | [Hombres de metal](ep10-hombres-de-metal.md) | IV | ✍️ Borrador |
+| 11 | [Maraqa](ep11-maraqa.md) | V | ✍️ Borrador |
+| 12 | [Las Cuevas](ep12-las-cuevas.md) | VI | ✍️ Borrador |
+| 13 | [Los bandidos](ep13-los-bandidos.md) | VI | ✍️ Borrador |
+| 14 | [Hakaru](ep14-hakaru.md) | VII | ✍️ Borrador |
 | 15 | [David contra la Roca](ep15-david-contra-la-roca.md) | VII | ⏳ |
 | 16 | [El Bosque de los Susurros](ep16-el-bosque-de-los-susurros.md) | VIII | ⏳ |
 | 17 | [El salto](ep17-el-salto.md) | VIII | ⏳ |

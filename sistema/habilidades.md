@@ -9,7 +9,7 @@ Cada habilidad se gana **por algo que Nahu hace en pantalla**, nunca de regalo. 
 | 6 | **Instinto de Supervivencia** | Pasiva | Sobrevive al lobo herido | Una vez por combate, aguanta un golpe mortal con 1 de vida |
 | 9 | **Constructor** | Activa | Construye el puente | Crea estructuras improvisadas (puentes, escaleras, refugios) |
 | 10 | **Sigilo Lv.1** | Activa | Pasa junto a los colonos en la playa | Se mueve sin ser detectado |
-| 12 | **Sigilo Lv.2** | Activa | Pasa junto al oso dormido | Menos ruido y más tiempo oculto |
+| 12 | **Sigilo Lv.2** | Activa | Cruza la cámara de los murciélagos gigantes sin despertarlos | Menos ruido y más tiempo oculto |
 | 13 | **Lectura de Marcas** | Pasiva | Ilka le enseña | Entiende símbolos antiguos. **Las ventanas se ven sin fallos.** |
 | 15 | **Lectura de Combate** | Pasiva | Estudia a Borak | Detecta el punto débil o el patrón de un rival más fuerte |
 | 16 | **Sentido del Eco** | Pasiva | Resuelve las piedras que cantan | Se orienta por el sonido en lugares confusos |

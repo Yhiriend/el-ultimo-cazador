@@ -11,6 +11,10 @@
 | Edad de Nahu | ✅ **16 años** (Ilka 17) |
 | Organización | ✅ Repositorio con carpetas por tema, parte y capítulo |
 | Lore ampliado (línea de tiempo, facciones, fichas y secretos) | ✅ Aprobado el 05/12/2026. 📝 queda solo para lo que sigue por decidir |
+| Idioma de los colonos: la marca traduce a trozos (subtítulos con fallos) | ✅ Aprobado el 05/12/2026 (Ep. 10) |
+| Nahu pierde una sandalia en el río y va descalzo hasta Maraqa | ✅ Aprobado el 05/12/2026 (Ep. 09–11) |
+| Sigilo Lv.2 se gana con los murciélagos (Ep. 12), no con el oso | ✅ Aprobado el 05/12/2026 (Ep. 12) |
+| Huecos de coherencia de los Ep. 01–14 (mapa, calendario, colonos de avanzada, inventario, estadísticas, sincronización oculta, animales y tecnología, origen de las marcas) | ✅ Rellenados el 05/12/2026 a pedido del autor |
 
 ## Edad de Nahu: por qué 16
 

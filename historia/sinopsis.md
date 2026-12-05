@@ -35,6 +35,7 @@ La nave del final no puede salir de la nada. Estas son las pistas repartidas a l
 | La historia del Viejo Ib ("cayeron de la estrella") | 4 | Memoria oral real de la caída |
 | Metal liso entre los huesos | 8 | Un trozo del casco de la nave |
 | Los colonos hablan de "luces que cayeron al este" | 10 | Los colonos también vieron señales |
+| La marca le traduce a trozos el idioma de los colonos | 10 | El sistema de la nave interpreta idiomas: prepara que Nahu entienda su voz en el Ep. 22 |
 | Engranajes de metal en las trampas de los ancestros | 12 | Tecnología de la tripulación |
 | Pinturas de figuras bajando en una "lágrima" | 13 | La cápsula de descenso |
 | La Hoja de Piedra-Cielo, que nunca se oxida | 16 | Una herramienta de la nave |

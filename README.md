@@ -17,7 +17,7 @@ Un chico de una tribu primitiva rompe el tabú de su aldea para explorar el mund
 | Sistema de videojuego | ✅ Aprobado |
 | Desglose en 22 episodios | ✅ Aprobado |
 | Lore ampliado (línea de tiempo, facciones, fichas) | ✅ Aprobado |
-| Diálogos | ✍️ En curso (Ep. 01–08 en borrador) |
+| Diálogos | ✍️ En curso (Ep. 01–14 en borrador) |
 | Producción (prompts y video) | ⏳ Pendiente |
 
 ---
@@ -32,6 +32,7 @@ el-ultimo-cazador/
 │   └── linea-de-tiempo.md         ← lore: de la caída de la nave al presente
 ├── mundo/
 │   ├── lugares.md                 ← cada zona del mapa
+│   ├── mapa.md                    ← direcciones, ruta y calendario del viaje
 │   └── facciones.md               ← tribus, colonos y bandidos
 ├── personajes/
 │   ├── README.md                  ← índice y relaciones

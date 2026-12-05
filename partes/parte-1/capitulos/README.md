@@ -16,7 +16,7 @@
 | 12 | [Las Cuevas](ep12-las-cuevas.md) | VI | ✍️ Borrador |
 | 13 | [Los bandidos](ep13-los-bandidos.md) | VI | ✍️ Borrador |
 | 14 | [Hakaru](ep14-hakaru.md) | VII | ✍️ Borrador |
-| 15 | [David contra la Roca](ep15-david-contra-la-roca.md) | VII | ⏳ |
+| 15 | [David contra la Roca](ep15-david-contra-la-roca.md) | VII | ✍️ Borrador |
 | 16 | [El Bosque de los Susurros](ep16-el-bosque-de-los-susurros.md) | VIII | ⏳ |
 | 17 | [El salto](ep17-el-salto.md) | VIII | ⏳ |
 | 18 | [El camino cerrado](ep18-el-camino-cerrado.md) | IX | ⏳ |

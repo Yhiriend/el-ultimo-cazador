@@ -26,7 +26,7 @@ INVENTARIO [6/6]  (después del Ep. 12)
 | 11 | 6/6 | + Cuerda trenzada | Pago de los pescadores (bolsa llena) |
 | 12 | 6/6 | − Carne seca · + Piedra de luz · Agua 3/5 | El dilema: deja la carne de su madre |
 | 13 | 6/6 | Agua 2/5 | Cura a Ilka |
-| 15 | 8/8 | La chaqueta añade 2 espacios; la lanza va a la espalda | Regalo de Borak *(por confirmar al escribir el guion)* |
+| 15 | 6/8 | La chaqueta añade 2 espacios (dos huecos libres); la lanza va a la espalda | Regalo de Borak |
 
 **Lo que no ocupa espacio:** lo que lleva puesto o en la mano (sandalias de fibra, la antorcha de Maraqa, la lanza a la espalda, la chaqueta y, desde el Ep. 16, la Hoja de Piedra-Cielo en la cintura). El collar sí cuenta como objeto de la bolsa en las ventanas de inventario, aunque se vea colgado al cuello, para que el dilema del Ep. 12 tenga sentido. 📝 Si se prefiere, el collar puede pasar a "equipado" y el dilema se mantiene igual, porque la cuerda y la piedra de luz siguen sin caber juntas con todo lo demás.
 

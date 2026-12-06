@@ -19,6 +19,10 @@
 | Escena final tras "FIN DE LA PARTE 1": una nave de **cazadores** en otra galaxia capta la señal de la nave despierta y pone rumbo al planeta de Nahu | ✅ Decidido por el autor el 06/12/2026 (Ep. 22) |
 | Cómo nombran los cazadores el espacio: nombre + coordenadas en 3 ejes. Galaxia **Ossaria** (35542.33 · 43323.50 · 443.534), planeta **Tahel-512** (1207.88 · 9341.02 · 58.317) | ✅ Decidido por el autor el 06/12/2026 |
 | Nombre **Velari** para el pueblo de la Espiral (como lo llaman los cazadores) | ✅ Aprobado el 06/12/2026 |
+| Estilo visual: **cinemática de videojuego** (3D semirrealista) | ✅ Decidido el 06/12/2026 |
+| Herramientas: **Muse Video** (Meta) para video, **ElevenLabs** para voces, CapCut o After Effects para el montaje | ✅ Decidido el 06/12/2026 |
+| Producción empieza por la biblia visual y el Ep. 01 como piloto | ✅ Decidido el 06/12/2026 |
+| Acento de las voces: **español latino neutro** | ✅ Decidido el 06/12/2026 |
 | Huecos de coherencia de la Parte 1 completa (estrella lenta = baliza Velari, misión oculta, índices y resumen por actos) | ✅ Rellenados el 06/12/2026 a pedido del autor |
 
 ## Edad de Nahu: por qué 16

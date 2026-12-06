@@ -18,3 +18,23 @@
 - **Etiquetar como contenido generado con IA** en TikTok, YouTube y Meta, y que cada episodio tenga narrativa original (no plantillas repetidas) para no chocar con la política de contenido "inauténtico" de YouTube.
 
 ---
+
+## Herramientas y flujo de trabajo (✅ decidido el 06/12/2026)
+
+| Paso | Herramienta | Qué se hace |
+|---|---|---|
+| Estilo | — | **Cinemática de videojuego**: 3D semirrealista (ver [biblia visual](biblia-visual.md)) |
+| 1. Referencias | Muse Image (u otro generador de imagen) | Hojas de referencia de cada personaje y objeto clave; se guardan y se reutilizan siempre |
+| 2. Imagen clave | Muse Image | El primer fotograma de cada plano, con los bloques de la biblia |
+| 3. Video | **Muse Video** (Meta) | Un clip por plano, a partir de la imagen clave si Muse lo admite; sonido de ambiente y efectos |
+| 4. Voces | **ElevenLabs** | Una voz fija por personaje (ver [voces.md](voces.md)), una toma por frase |
+| 5. Montaje | CapCut o After Effects | Clips, voces, ventanas, indicadores, subtítulos y contador `Ep. X/22` |
+
+**Reglas para escribir prompts de Muse Video** (según guías de terceros; confirmar en el piloto):
+- **Un plano y una acción principal por prompt.** Varias escenas en un mismo prompt dan malos resultados.
+- **Orden de las capas:** encuadre → personaje (bloque fijo) → acción → lugar → cámara → luz y paleta → sonido → estilo → formato.
+- **El formato se escribe en palabras** al final (`Vertical portrait format, nine by sixteen.`), sin parámetros ni números raros.
+- **El sonido que se pide a Muse es solo ambiente y efectos** (`no music, no voices`). Las voces y la música se ponen en el montaje.
+- **Prompts en inglés**, explicaciones en español.
+
+**Organización de los prompts:** un archivo por episodio en [prompts/parte-1/](prompts/parte-1/). El primero, [ep01.md](prompts/parte-1/ep01.md), es el **piloto**: al terminarlo se rellena su tabla de resultados y se ajustan la biblia y estas reglas antes de seguir con el resto.

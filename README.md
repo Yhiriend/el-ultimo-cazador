@@ -18,7 +18,7 @@ Un chico de una tribu primitiva rompe el tabú de su aldea para explorar el mund
 | Desglose en 22 episodios | ✅ Aprobado |
 | Lore ampliado (línea de tiempo, facciones, fichas) | ✅ Aprobado |
 | Diálogos | ✍️ Completos en borrador (Ep. 01–22), pendientes de revisión |
-| Producción (prompts y video) | ⏳ Pendiente |
+| Producción (prompts y video) | 🛠️ En curso: biblia visual, voces y piloto del Ep. 01 |
 
 ---
 
@@ -54,7 +54,10 @@ el-ultimo-cazador/
 │       ├── README.md              ← la historia completa por actos
 │       └── capitulos/             ← un archivo por episodio (ep01 … ep22)
 └── produccion/
-    ├── guia-produccion-ia.md      ← estilo visual, ventanas y voces
+    ├── guia-produccion-ia.md      ← reglas, herramientas y flujo de trabajo
+    ├── biblia-visual.md           ← estilo, bloques de personajes, lugares y ventanas
+    ├── voces.md                   ← fichas de voz para ElevenLabs
+    ├── prompts/parte-1/           ← prompts plano a plano (ep01 = piloto)
     ├── decisiones.md              ← registro de decisiones tomadas
     └── analisis-mercado.md        ← por qué este formato (tendencias y monetización)
 ```

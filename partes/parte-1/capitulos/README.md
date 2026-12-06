@@ -17,10 +17,10 @@
 | 13 | [Los bandidos](ep13-los-bandidos.md) | VI | ✍️ Borrador |
 | 14 | [Hakaru](ep14-hakaru.md) | VII | ✍️ Borrador |
 | 15 | [David contra la Roca](ep15-david-contra-la-roca.md) | VII | ✍️ Borrador |
-| 16 | [El Bosque de los Susurros](ep16-el-bosque-de-los-susurros.md) | VIII | ⏳ |
-| 17 | [El salto](ep17-el-salto.md) | VIII | ⏳ |
-| 18 | [El camino cerrado](ep18-el-camino-cerrado.md) | IX | ⏳ |
-| 19 | [Arqueros](ep19-arqueros.md) | IX | ⏳ |
-| 20 | [Carros de fuego](ep20-carros-de-fuego.md) | X | ⏳ |
-| 21 | [La puerta sin cerradura](ep21-la-puerta-sin-cerradura.md) | XI | ⏳ |
-| 22 | [Bienvenido de vuelta](ep22-bienvenido-de-vuelta.md) | XI | ⏳ |
+| 16 | [El Bosque de los Susurros](ep16-el-bosque-de-los-susurros.md) | VIII | ✍️ Borrador |
+| 17 | [El salto](ep17-el-salto.md) | VIII | ✍️ Borrador |
+| 18 | [El camino cerrado](ep18-el-camino-cerrado.md) | IX | ✍️ Borrador |
+| 19 | [Arqueros](ep19-arqueros.md) | IX | ✍️ Borrador |
+| 20 | [Carros de fuego](ep20-carros-de-fuego.md) | X | ✍️ Borrador |
+| 21 | [La puerta sin cerradura](ep21-la-puerta-sin-cerradura.md) | XI | ✍️ Borrador |
+| 22 | [Bienvenido de vuelta](ep22-bienvenido-de-vuelta.md) | XI | ✍️ Borrador |

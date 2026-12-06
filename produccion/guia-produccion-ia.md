@@ -5,7 +5,7 @@
 - **Paleta de color por zona**: verde cálido en Kaywa, gris azulado en el Bosque Oscuro, dorado en la playa, blanco frío en la montaña, rojo en el desierto y azul neón en la nave. Ayuda a que cada episodio se reconozca de un vistazo.
 - **Recursos de serie**: un sonido o frase de cierre recurrente y un contador visible en la portada ("Ep. 7/22") para que quieran ver la serie completa.
 - **Ventanas del sistema: se añaden en edición, no con la IA de video.** Los generadores de video deforman el texto, así que las ventanas se hacen con plantillas en CapCut o After Effects. Reglas:
-  - **Un solo estilo siempre**: holograma cian translúcido con borde de espiral y fuente legible.
+  - **Un solo estilo siempre**: holograma cian translúcido con borde de espiral y fuente legible. **Única excepción:** la ventana de alerta `⚠ DETECTADO` (Ep. 19), con el mismo diseño pero en **rojo**.
   - **Máximo 3 líneas** y **2 a 3 segundos** en pantalla.
   - **En el tercio superior del video**, lejos de los botones de la derecha y del texto inferior de TikTok, Reels y Shorts.
   - **Máximo 1 o 2 ventanas por episodio** para que no tapen la historia.

@@ -22,11 +22,11 @@
 - **El luchador vencido (Ep. 14):** el último que perdió contra Borak. Bromista y amable, le presta a Nahu una piel de cabra y le explica las reglas, que solo Borak conoce el camino para bajar y que quien lo vence recibe su regalo. Sin nombre en la Parte 1.
 
 ## Viejo nómada de Seret
-- **Ep. 20.** Cuenta la historia de su abuelo:
+- **Ep. 20.** Cuenta la historia de su abuelo (en Seret, "mi abuelo" es cualquier antepasado; ver [facciones.md](../mundo/facciones.md)):
   > *"Mi abuelo vio dioses bajar del cielo en carros de fuego. Uno cayó cerca de aquí y la tierra tembló. Los que sobrevivieron caminaron hacia los valles verdes… y nunca volvieron."*
 
 ## Niña nómada de Seret
-- **Ep. 20.** Le susurra a Nahu dónde está el templo:
+- **Ep. 20.** Unos diez años. Desobedece a los mayores, que consideran el templo prohibido, cuando ve brillar la marca de Nahu. Le susurra dónde está el templo:
   > *"El Templo de los que Cayeron está en la cueva del cañón. Nadie puede entrar. La puerta no tiene cerradura."*
 
 ## Aldeanos de Kaywa

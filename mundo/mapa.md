@@ -57,8 +57,9 @@ Narrativamente, el lazo hace que el muro de espinas del Ep. 07 se cierre en el E
 | Día 4 | 12 | Sube a la montaña con la antorcha de Maraqa; entra en las cuevas al anochecer |
 | Día 5 | 13 | Rescate de Ilka (lleva siete días fuera de casa: "cinco días" cuando lo cuenta su madre, el día 3) |
 | Día 5 → 6 | 14–15 | Sale a la cima nevada; la pelea con Borak |
-| Día 6–7 | 16–17 | Bosque de los Susurros y el salto *(por confirmar al escribir los guiones)* |
-| Día 7–8 | 18–19 | Cerca de Kaywa; la pradera; el Bosque de Espinas *(por confirmar)* |
-| Día 9–10 | 20–22 | Desierto de Seret y el templo *(por confirmar)* |
+| Día 6–7 | 16–17 | Bosque de los Susurros y el salto |
+| Día 7–8 | 18–19 | Atardecer del día 7: sale del río cerca de Kaywa y duerme fuera; amanecer del día 8: corta la muralla y entra al Bosque de Espinas |
+| Día 9 | 20 | Cae en el desierto a mediodía; los nómadas; la historia al atardecer |
+| Día 10 | 21–22 | Entra al templo al amanecer; la nave. Los colonos llegan al cañón al atardecer |
 
 En total, **unos diez días** fuera de casa. Es poco tiempo para tanto cambio, y eso refuerza el impacto cuando ve el humo de Kaywa en el Ep. 18.

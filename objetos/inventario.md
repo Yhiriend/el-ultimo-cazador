@@ -27,6 +27,10 @@ INVENTARIO [6/6]  (después del Ep. 12)
 | 12 | 6/6 | − Carne seca · + Piedra de luz · Agua 3/5 | El dilema: deja la carne de su madre |
 | 13 | 6/6 | Agua 2/5 | Cura a Ilka |
 | 15 | 6/8 | La chaqueta añade 2 espacios (dos huecos libres); la lanza va a la espalda | Regalo de Borak |
+| 17 | 6/8 | La Hoja va en la faja (no ocupa espacio) | Centro del laberinto |
+| 19 | 6/8 | Agua 1/5 | La flecha del arquero |
+| 21 | 6/8 | Agua 0/5 (la cantimplora vacía se queda) | La última gota, en el templo |
+| 22 | 5/8 | − Metal desconocido | Encaja en el casco de la nave |
 
-**Lo que no ocupa espacio:** lo que lleva puesto o en la mano (sandalias de fibra, la antorcha de Maraqa, la lanza a la espalda, la chaqueta y, desde el Ep. 16, la Hoja de Piedra-Cielo en la cintura). El collar sí cuenta como objeto de la bolsa en las ventanas de inventario, aunque se vea colgado al cuello, para que el dilema del Ep. 12 tenga sentido. 📝 Si se prefiere, el collar puede pasar a "equipado" y el dilema se mantiene igual, porque la cuerda y la piedra de luz siguen sin caber juntas con todo lo demás.
+**Lo que no ocupa espacio:** lo que lleva puesto o en la mano (sandalias de fibra, la antorcha de Maraqa, la lanza a la espalda, la chaqueta y, desde el Ep. 17, la Hoja de Piedra-Cielo en la cintura). El collar sí cuenta como objeto de la bolsa en las ventanas de inventario, aunque se vea colgado al cuello, para que el dilema del Ep. 12 tenga sentido. 📝 Si se prefiere, el collar puede pasar a "equipado" y el dilema se mantiene igual, porque la cuerda y la piedra de luz siguen sin caber juntas con todo lo demás.
 

@@ -14,5 +14,5 @@
 - Ep. 11: `MISIÓN SECUNDARIA: Rescata a Ilka en las Cuevas de los Ancestros`
 - Ep. 14: `DESAFÍO: Vence al campeón de Hakaru`
 - Ep. 20: `MISIÓN PRINCIPAL: Encuentra el Templo de los que Cayeron`
-- **Misión oculta (aparece en el Ep. 4, tras la historia del Viejo Ib):** `MISIÓN: ??? — Vuelve a casa.` Nahu cree que se refiere a Kaywa. **En realidad "casa" es la nave.**
+- **Misión oculta (aparece en el Ep. 4, tras la historia del Viejo Ib):** `MISIÓN: ??? — Vuelve a casa.` Nahu cree que se refiere a Kaywa. **En realidad "casa" es la nave.** Vuelve a aparecer, ya sin fallos, frente a Kaywa (Ep. 18), y no se borra cuando Nahu se aleja. Se completa en el Ep. 22: `MISIÓN OCULTA: Vuelve a casa — COMPLETADA`.
 

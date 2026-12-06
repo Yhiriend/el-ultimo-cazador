@@ -9,6 +9,7 @@
 | **Ilka** | Aliada, lectora de marcas | 17 | 13 | [ilka.md](ilka.md) |
 | **Borak "La Roca"** | Campeón de Hakaru | ~30 | 14 | [borak.md](borak.md) |
 | **Los Colonos** | Amenaza de fondo | — | 10 | [colonos.md](colonos.md) |
+| **Los Cazadores** | Los que persiguen a los Velari | — | 22 (escena final) | [facciones.md](../mundo/facciones.md) |
 | Secundarios | Jefa de Maraqa, nómadas, bandidos… | — | varios | [secundarios.md](secundarios.md) |
 
 ## Relaciones
@@ -25,6 +26,7 @@
                  JEFA DE MARAQA
 
   COLONOS ──── buscan lo mismo que ────► NAHU (la nave)
+  CAZADORES ── persiguen a los Velari ──► NAHU (el Portador)
 ```
 
 ## Ficha visual: reglas comunes para la IA

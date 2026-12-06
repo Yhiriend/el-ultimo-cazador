@@ -17,8 +17,8 @@
 | 13 | 6 → 7 | Lectura de Marcas: **las ventanas se ven claras por primera vez**; sincronización 40% |
 | 14 | 7 | Ventana de análisis del rival: `BORAK — FUE 18 · AGI 4` |
 | 15 | 7 → 8 | Lectura de Combate; recibe la lanza y la chaqueta (+2 espacios) |
-| 16 | 8 → 9 | Sentido del Eco; la Hoja hace subir la sincronización al 65% |
-| 17 | 9 | Título: Sin Miedo al Vacío |
+| 16 | 8 → 9 | Sentido del Eco; encuentra la Hoja (sin tocarla todavía) |
+| 17 | 9 | Arranca la Hoja: sincronización 65%; título: Sin Miedo al Vacío |
 | 18 | 9 → 10 | `CAMINO DESBLOQUEADO`; Corte Celeste |
 | 19 | 10 | Agua 1/5; Sigilo Lv.3; ventana de alerta: `DETECTADO` |
 | 20 | 10 → 11 | Piel de Desierto; misión principal; sincronización 85% |

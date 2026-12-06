@@ -6,7 +6,7 @@ Las armas que Nahu usa o encuentra en la Parte 1. Las estadísticas de bonificac
 |---|---|---|---|---|---|
 | 1 | **Cuchillo de obsidiana** | Corta, cuerpo a cuerpo | 1 | FUE +1 | Su padre, en la prueba |
 | 2 | **Lanza de Borak** | Larga, alcance medio | 15 | FUE +2 · alcance | Al vencer a Borak |
-| 3 | **Hoja de Piedra-Cielo** | Machete de metal desconocido | 16 | FUE +3 · habilidad Corte Celeste | Centro del laberinto |
+| 3 | **Hoja de Piedra-Cielo** | Machete de metal desconocido | 17 | FUE +3 · habilidad Corte Celeste | Centro del laberinto |
 
 ---
 

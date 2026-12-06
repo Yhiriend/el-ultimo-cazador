@@ -28,6 +28,8 @@
 - **Cómo viven:** caravanas que se mueven entre los oasis.
 - **Memoria:** guardan las historias más antiguas sobre los "dioses que bajaron en carros de fuego" porque sus abuelos lo vieron.
 - **Relación con el templo:** saben dónde está, pero lo consideran prohibido.
+- **"Mi abuelo":** en Seret, "mi abuelo" es **cualquier antepasado**. Las historias se cuentan siempre en primera persona ("mi abuelo vio…") para recordar que las vio un hombre con sus ojos. Por eso el viejo nómada del Ep. 20 dice que su abuelo vio caer la nave, aunque fue hace unos 300 años.
+- **Animales de carga:** de cuello largo y patas finas, propios de este mundo (no camellos).
 
 ## Los Colonos
 - **Quiénes son:** hombres de otra tierra, al otro lado del mar.
@@ -39,3 +41,11 @@
 ## Los Bandidos de las Cuevas
 - **Quiénes son:** tres saqueadores que buscan "el tesoro de los dioses" en las cuevas.
 - **Rol:** antagonistas menores del Ep. 13. Secuestran a Ilka porque creen que ella puede leer el camino.
+
+## Los Cazadores (fuera del planeta)
+- **Quiénes son:** la tripulación de una nave oscura de otra galaxia. Persiguen a la Espiral desde hace 300 años.
+- **Cómo llaman a los demás:** a los de la Espiral, **los Velari**; al planeta de Nahu, **Tahel-512**, en la galaxia **Ossaria**.
+- **Cómo nombran el espacio:** como un catálogo de caza: nombre, número de catálogo y coordenadas en tres ejes. Galaxia Ossaria: `35542.33 · 43323.50 · 443.534`. Planeta Tahel-512: `1207.88 · 9341.02 · 58.317` (dentro de la galaxia).
+- **Primera aparición:** escena final del Ep. 22. Captan la señal de la nave al despertar y ponen rumbo a Tahel-512.
+- **Ficha visual:** siempre en silueta, con cascos y armaduras de caza; luz roja dentro de su nave, angulosa y oscura (lo contrario de la Espiral). Idioma grave y cortante, subtitulado limpio.
+- **Por qué persiguen a los Velari:** sin decidir. Es el gran misterio de la Parte 2.

@@ -48,8 +48,9 @@ No todas las subidas se ven. Algunas pasan **sin ventana**, para no gastar el m�
 | 8 | ~12% | No | Toca el fragmento de casco (la marca brilla más que nunca) |
 | 12 | ~15% | No | Toca la piedra de luz y bebe el segundo sorbo |
 | 13 | 40% | Sí | Piedra de luz + descifrar marcas + la espiral de la pintura, todo a la vez |
-| 16 | 65% | Sí | La Hoja de Piedra-Cielo |
+| 17 | 65% | Sí | Toca y arranca la Hoja de Piedra-Cielo |
 | 20 | 85% | Sí | Entiende que los valles verdes son Kaywa |
+| 21 | ~90% | No | Bebe la última gota del Agua del Ojo |
 | 22 | 100% | Sí | La nave |
 
 ## Los animales y la tecnología de la Espiral

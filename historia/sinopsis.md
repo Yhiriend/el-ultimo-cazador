@@ -28,7 +28,7 @@ La nave del final no puede salir de la nada. Estas son las pistas repartidas a l
 
 | Pista | Episodio | Qué es en realidad |
 |---|---|---|
-| Estrella que cruza el cielo demasiado lento | 1 | Una nave o un satélite: alguien más sigue allá arriba |
+| Estrella que cruza el cielo demasiado lento | 1 | Una baliza de la Espiral que bajaba a despertar a la nave al detectar al Portador |
 | La marca en espiral en la muñeca de Nahu | 1–2 | Un enlace genético con la nave |
 | Ventanas de símbolos rotos que solo Nahu ve | 2 | La interfaz de la nave, todavía mal sincronizada |
 | El Agua del Ojo que brilla y cura | 3, 6 | Nanomáquinas que se filtran de la nave al manantial |
@@ -38,15 +38,17 @@ La nave del final no puede salir de la nada. Estas son las pistas repartidas a l
 | La marca le traduce a trozos el idioma de los colonos | 10 | El sistema de la nave interpreta idiomas: prepara que Nahu entienda su voz en el Ep. 22 |
 | Engranajes de metal en las trampas de los ancestros | 12 | Tecnología de la tripulación |
 | Pinturas de figuras bajando en una "lágrima" | 13 | La cápsula de descenso |
-| La Hoja de Piedra-Cielo, que nunca se oxida | 16 | Una herramienta de la nave |
+| La Hoja de Piedra-Cielo, que nunca se oxida | 16–17 | Una herramienta de la nave |
 | Los colonos tienen dibujada la espiral | 19 | Buscan la nave |
 | "Los sobrevivientes caminaron a los valles verdes" | 20 | Los fundadores de Kaywa |
 | La puerta que se abre con la marca | 21 | Reconocimiento del Portador |
+| La misión "Vuelve a casa" no se borra frente a Kaywa | 18 | "Casa" no es Kaywa: es la nave |
 | "Bienvenido de vuelta, Portador" | 22 | La nave reconoce a uno de los suyos |
+| El metal del Bosque Oscuro encaja en el casco | 22 | Era un trozo de la nave |
 
 ## Lo que queda abierto para la Parte 2
 
-- ¿Qué "persigue" a los Primeros, según la historia del Viejo Ib?
+- Los **cazadores** que perseguían a los Primeros (los Velari) han captado la señal de la nave y vienen hacia Tahel-512. ¿Por qué los persiguen?
 - ¿Qué hará la nave ahora que despertó?
 - Los colonos han llegado a la entrada del cañón.
 - Ilka prometió que se volverían a ver.

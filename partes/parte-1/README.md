@@ -85,7 +85,7 @@ Borak le indica el único camino para bajar: el **Bosque de los Susurros**, un l
 2. **Los caminos repetidos**: usa marcas en los árboles con su cuchillo para no dar vueltas en círculo.
 3. **El espejo de agua**: un estanque que refleja un camino que no existe en la realidad. Tiene que seguir el reflejo, no lo que ve.
 
-En el centro del laberinto, clavada en una roca cubierta de musgo, está la **Hoja de Piedra-Cielo**: un machete de metal que no se oxida, con la espiral grabada. Al tocarlo, **la marca de su muñeca se calienta**.
+En el centro del laberinto, clavada en una roca cubierta de musgo, está la **Hoja de Piedra-Cielo**: un machete de metal que no se oxida, con la espiral grabada. Al tocarlo, **la marca de su muñeca se calienta**, y solo sale de la roca cuando la agarra con la mano de la marca. Detrás de él, el laberinto se sella.
 
 La única salida es una **cascada gigante**. Nahu duda, mira el vacío y salta. Corte a negro. *(Cliffhanger ideal para un episodio.)*
 
@@ -126,7 +126,11 @@ Una voz suave, en un idioma que Nahu **extrañamente entiende**, dice:
 
 Es la primera vez que el sistema **habla**, y Nahu reconoce el tono: es la misma "voz" que ha escrito cada ventana desde el día de los conejos.
 
-**FIN DE LA PARTE 1.**
+Antes, el **metal del Bosque Oscuro** encaja en un hueco del casco, la nave se enciende y la misión oculta se completa: *"Vuelve a casa"* nunca habló de Kaywa.
 
 *(Al mismo tiempo, en el exterior: los colonos llegan a la entrada del cañón.)*
+
+**FIN DE LA PARTE 1.**
+
+*(Escena final: en otra galaxia, una nave de **cazadores** capta la señal de la nave despierta. "Son los Velari." Ponen rumbo a la galaxia Ossaria, planeta Tahel-512.)*
 

@@ -13,7 +13,7 @@ Hablan un idioma inventado, áspero, que no se parece a ningún idioma real. Nah
 - **La avanzada**, internada por el este, que acampa en el Bosque de Espinas con arqueros (Ep. 19). El "trueno sin nubes" del Ep. 07 es un disparo de la avanzada cazando bisontes. Ver [mapa.md](../mundo/mapa.md).
 
 ## Qué saben
-- Vieron **luces caer al este, más allá de las montañas** (Ep. 10).
+- Vieron **luces caer al este, más allá de las montañas** (Ep. 10). Era la baliza de la Espiral bajando hacia el cañón (ver [línea de tiempo](../historia/linea-de-tiempo.md)).
 - Tienen **mapas con dibujos del cielo y de la espiral** (Ep. 19).
 - Llegan a la entrada del cañón del templo justo cuando termina la Parte 1 (Ep. 22).
 
@@ -28,7 +28,7 @@ Hablan un idioma inventado, áspero, que no se parece a ningún idioma real. Nah
 **En la Parte 1 Nahu nunca pelea con ellos: siempre los esquiva.** Son demasiado poderosos, y eso deja el enfrentamiento para la Parte 2.
 
 ## Líder
-**El Capitán Varek**: un explorador ambicioso, culto y frío. No es un bruto, sino alguien que **quiere entender** la tecnología para dársela a su rey. Puede aparecer de espaldas en el Ep. 19, mirando el mapa con la espiral, sin mostrar la cara hasta la Parte 2.
+**El Capitán Varek**: un explorador ambicioso, culto y frío. No es un bruto, sino alguien que **quiere entender** la tecnología para dársela a su rey. Aparece de espaldas en el Ep. 19, mirando el mapa con la espiral, sin mostrar la cara ni decir su nombre hasta la Parte 2. Su frase: *"El fuego no cayó al azar. Alguien lo guió hasta aquí."*
 
 ## Ficha visual (para la IA)
 - Armaduras de metal tipo peto y morrión (yelmo), ropa de tela gruesa y botas altas.
